@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZilKreol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      background-color: #F8F5F0;
+      color: #1C1C1C;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navigation */
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      z-index: 10;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 1000;
+      font-size: 2em;
+      color:#CBA135;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    nav ul li {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      color: #CBA135;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #b39549;
+    }
+
+    /* about section */
+    .about-section {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 160px 80px 80px;
+        text-align: center;
+    }
+
+    .about-section h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-style: italic;
+      font-size: 2.8em;
+      color: #CBA135;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      max-width: 850px;
+      font-size: 1.1em;
+      line-height: 2;
+      color: #2E2E2E;
+    }
+
+    .about- section img {
+        width: 100px;
+        border-radius: 10px;
+        margin-top: 30px;
+    }
+
+    .skills{
+     margin-top: 20px;
+     font-style: normal;
+     color: #3a3a3a;
+    }
+
+    .skills h2 {
+        font-family: 'playfair Display', sherif;
+        font-style: italic;
+        color: #CBA135;
+        margin-bottom: 10px;
+    }
+
+    .contact {
+        margin-top: 40px;
+        font-style: normal;
+    }
+
+    .contact a {
+        color: #CBA135;
+        text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-family: 'Lora', serif;
+      font-style: italic;
+      color: #CBA135;
+      background-color: #F8F5F0;
+      border-top: 1px solid #e2dccc;
+    }
+
+    </style>
+    </head>
+    <body>
+
+  <header>
+    <div class="logo">ZilKreol</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Index</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About You</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+   <section class="about-section">
+    <h1>Meet Orphelie</h1>
+    <p>
+      I’m Orphelie, a Rodrigan deeply inspired by the island’s natural beauty, vibrant culture, and the artistry of its people. 
+      I started <strong>ZilKreol</strong> to give our local artisans a space to shine — to connect their handmade creations and unique stories with the world. 
+      My dream is to preserve our traditions, empower our communities, and let others experience Rodrigues not just as a destination, but as a way of life filled with warmth, color, and meaning.
+    </p>
+
+    <div class="skills">
+        <h2>Skills</h2>
+        <p><strong>Technical:</strong> Web design, coding</p>
+      <p><strong>Soft:</strong>Communication, creativity, adaptability, and teamwork.</p>
+    </div>
+   
+    <img src="orphelie.jpeg" alt="picture of me" width="350">
+
+   <div class="contact">
+    <h2>Contact Details</h2>
+    <p>Email: <a href="mailto:m.perrine@alustudent.com">m.perrine@alustudent.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/orphelie-perrine-033744355/" target="_blank">Orphelie Perrine</a></a></p>
+   </div>
+    
+  </section>
+
+  <footer>
+    &copy; Orphelie.2025
+  </footer>
+  </body>
+  </html>

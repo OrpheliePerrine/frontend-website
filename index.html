@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>zilkreol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1&family=Parisienne&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      background-color: #F8F5F0;
+      color: #1C1C1C;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navigation */
+    header {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+      }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 1000;
+      font-size: 2em;
+      color:#CBA135;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    nav ul li {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      color: #CBA135;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #b39549;
+    }
+
+    /* Overlay text */
+    .text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: #CBA135;
+      z-index: 2;
+    }
+
+    .text h1 {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 3.2em;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .text p {
+      font-family: 'Parisienne', cursive;
+      font-size: 1.4em;
+      color: #CBA135;
+    }
+
+    .placeholder {
+  height: 100vh; 
+  background-color: #F8F5F0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  padding: 20 20px;
+    }
+   .placeholder .text {
+    max-width: 800 px;
+    width: 90%;
+   }
+
+.text h1 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 3em;
+  margin-bottom: 30px;
+}
+
+.text p {
+  font-family: 'Lora';
+  font-size: 1.3em;
+  color: #CBA135;
+}
+    /* Cards section */
+    .cards-section {
+      padding: 80px 60px;
+      background-color: #F8F5F0;
+      text-align: center;
+    }
+
+    .cards-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 2em;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #FFFFFF;
+      width: 420px;
+      border: 1px solid #E0E0E0;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.3em;
+      margin: 15px 0 10px;
+    }
+
+    .card p {
+      font-size: 0.95em;
+      color: #555555;
+      padding: 0 15px 20px;
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      background-color: #FFFFFF;
+      font-size: 0.9em;
+      color: #777777;
+    }
+
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      .hero-text h1 {
+        font-size: 2.3em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <header>
+    <div class="logo">ZilKreol</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Index</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About You</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section Placeholder -->
+<div class="placeholder">
+  <div class="text">
+    <h1>My mission is to share the beauty and culture of Rodrigues with the world. I want to empower local artisans, preserve our traditions, and create meaningful connections through handmade crafts, authentic experiences, and sustainable tourism.</h1>
+    <p>My vision is to create a digital space where Rodrigues can finally shine on the world stage — a place where our culture, craft, and natural beauty are shared with pride. Through this platform, I hope to connect global audiences with authentic Rodrigan products, meaningful cultural experiences, and eco-friendly island stays. I imagine a future where local artisans, women’s cooperatives, and small producers can grow without limits, where every handmade item tells a story, and where visitors experience Rodrigues not just as tourists, but as part of the community.</p>
+  </div>
+</div>
+
+  <!-- Cards Section -->
+  <section class="cards-section">
+    <h2>Rodrigues Through Its People</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="sega.jpg" alt="Collection 1">
+        <h3>Rhythm of the Island</h3>
+        <p>“Feel the heartbeat of Rodrigues through Sega Tambour — where rhythm, laughter, and barefoot dancing under the stars bring our island’s spirit to life.”</p>
+      </div>
+      <div class="card">
+        <img src="artisana.jpg" alt="Collection 2">
+        <h3>Threads of Tradition</h3>
+        <p>“Every basket, bag, and carving tells a story — handmade by local artisans whose creativity and care keep our island’s traditions alive.”</p>
+      </div>
+      <div class="card">
+        <img src="peche.jpeg" alt="Collection 3">
+        <h3>Whispers of the Lagoon</h3>
+        <p>“From calm lagoons to deep blue seas, fishing is more than a livelihood here — it’s a way of life, passed down through generations of islanders who live in harmony with the ocean.”</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; Orphelie.2025
+    </footer>
+    </body>
+    </html>

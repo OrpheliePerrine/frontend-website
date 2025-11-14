@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZilKreol - Mission</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1&family=Parisienne&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      background-color: #F8F5F0;
+      color: #1C1C1C;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navigation */
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      z-index: 10;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 1000;
+      font-size: 2em;
+      color: #CBA135;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    nav ul li {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      color: #CBA135;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #b39549;
+    }
+
+    /* Mission Header */
+    .mission-header {
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding-top: 120px;
+    }
+
+    .mission-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-style: italic;
+      font-size: 2.8em;
+      color: #CBA135;
+      margin-bottom: 15px;
+    }
+
+    .mission-header h3 {
+      font-size: 1.2em;
+      max-width: 800px;
+      line-height: 1.5;
+      color: #2E2E2E;
+    }
+
+    /* Media */
+    .mission-media {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 50px 20px;
+      gap: 20px;
+    }
+
+    .mission-media iframe, .mission-media video, .mission-media img {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 10px;
+    }
+
+    /* Mission Description & Impact */
+    .mission-description, .mission-impact {
+      max-width: 850px;
+      margin: 0 auto 50px auto;
+      padding: 0 20px;
+      text-align: left;
+      line-height: 1.8;
+      color: #2E2E2E;
+    }
+
+    .mission-description h2, .mission-impact h2 {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 2em;
+      color: #CBA135;
+      margin-bottom: 15px;
+    }
+
+    .mission-impact ul {
+      margin-left: 20px;
+      list-style-type: disc;
+    }
+
+    .mission-impact li {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-family: 'Lora', serif;
+      font-style: italic;
+      color: #CBA135;
+      background-color: #F8F5F0;
+      border-top: 1px solid #e2dccc;
+    }
+
+    @media(max-width:768px){
+      nav ul{
+        flex-direction: column;
+        gap: 15px;
+      }
+      .mission-header h1{
+        font-size: 2em;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ZilKreol</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Index</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About You</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="mission-header">
+    <h1>Elevating Rodrigues Heritage</h1>
+    <h3>Aligned with GCGO: Culture and Tourism</h3>
+  </section>
+
+  <section class="mission-media">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d137711.7672127588!2d63.3381785374104!3d-19.71985369452303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x23e3ad387e3c69f9%3A0xbe4f2a93f00bf675!2sRodrigues!5e0!3m2!1sen!2smu!4v1763108743347!5m2!1sen!2smu" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <section class="mission-description">
+    <h2>About This Mission</h2>
+    <p>My mission is to strengthen economic resilience in Mauritius and Rodrigues by supporting local artisans, women’s cooperatives, and small producers. I am developing a digital platform that promotes authentic Rodrigan products, cultural experiences, and eco-friendly stays.</p>
+    <p>To achieve this, I researched community needs, identified market gaps for Rodrigan crafts, created cultural storytelling content, and explored ways to blend tourism with local culture.</p>
+    <p>This mission connects to my GCGO by addressing our region’s economic vulnerability and reducing over-dependence on mass tourism. Through digital innovation and cultural promotion, I aim to build a more diversified, inclusive, and sustainable economy.</p>
+  </section>
+
+  <section class="mission-impact">
+    <h2>Planned and Projected Impact</h2>
+    <ul>
+      <li>Create fair and sustainable income for Rodriguan artisans and small producers.</li>
+      <li>Give Rodrigues stronger digital visibility and global reach.</li>
+      <li>Reduce dependence on mass tourism by diversifying income sources.</li>
+      <li>Promote authentic cultural tourism and meaningful visitor experiences.</li>
+      <li>Preserve local traditions like Sega, fishing, and handicrafts.</li>
+      <li>Strengthen community pride and support youth entrepreneurship.</li>
+      <li>Build long-term economic resilience for Rodrigues and Mauritius.</li>    
+    </ul>
+  </section>
+
+  <footer>
+    &copy; Orphelie.2025
+  </footer>
+
+</body>
+</html>

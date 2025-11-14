@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact-Zilkreol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1&family=Parisienne&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      color: #1C1C1C;
+      background-color: #F8F5F0;
+      margin: 0;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #FFFFFF;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.8em;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1em;
+    }
+
+    nav ul li a:hover { color: #CBA135; }
+
+    .contact-hero {
+      height: 30vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .contact-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 3em;
+      margin-bottom: 15px;
+    }
+
+    .contact-hero p {
+      font-family: cursive;
+      font-size: 1.3em;
+      color: #CBA135;
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #FFFFFF;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #E0E0E0;
+      border-radius: 5px;
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1em;
+    }
+
+    .contact-form button {
+      background-color: #CBA135;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover { background-color: #A67C2A; }
+
+    #submit-message {
+      display: none;
+      text-align: center;
+      margin-top: 15px;
+      color: #1C1C1C;
+      font-style: italic;
+      font-family: 'Parisienne', cursive;
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      background-color: #FFFFFF;
+      font-size: 0.9em;
+      color: #777777;
+      margin-top: 60px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">ZilKreol</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Index</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About You</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-hero">
+    <h1>Want to Know more about my mission</h1>
+    <p>CONTACT ME</p>
+  </section>
+
+  <section class="contact-form">
+    <form id="feedbackForm">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+      <label for="phone">Phone (optional)</label>
+      <input type="tel" id="phone" name="phone" placeholder="+230 000 0000">
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="Reason for contact">
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Submit</button>
+      <div id="submit-message">Thank you! Your message has been received.</div>
+    </form>
+  </section>
+
+  <footer>
+    &copy; orphelie.2025. All rights belong.
+  </footer>
+
+  <script>
+    const form = document.getElementById('feedbackForm');
+    const submitMessage = document.getElementById('submit-message');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // prevent actual form submission for demo
+      // You could add AJAX here to send form data to server
+      submitMessage.style.display = 'block';
+      form.reset(); // clear the form fields
+    });
+  </script>
+
+</body>
+</html>
